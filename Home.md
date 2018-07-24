@@ -5,12 +5,12 @@
 ### 1. Mihir Gandhi:
 * **Degree:** Master's in Computer Science
 * **Graduation Year:** 2019
-* Interests: BasketBall, Reading
+* **Interests:** BasketBall, Reading
 
 
 ### 2. Vaibhav Shukla:
 * **Degree:** Master's in Computer Science
 * **Graduation Year:** 2018
-* Interests: Soccer, Distance Running, Mobile Development
+* **Interests:** Soccer, Distance Running, Mobile Development
 
  
