@@ -4,9 +4,10 @@ The three alternate topics the team is considering for the project are:
 * Problem statement : People can access the different books they want to read and keep a track of the books that they have read. Publishers can update books that they are going to publish. People can follow what other people are reading. 
 * Target audience : Students, Professors, General Public
 * Solution proposal : We are planning to create an application that can allow people to track the books they want to read and allows publishers to create posts for the new books they are publishing. 
+
 **Data source(s):** 
-*New York Times API : https://www.programmableweb.com/api/new-york-times-archive
-*Google Books API : https://www.programmableweb.com/api/google-books
+* New York Times API : https://www.programmableweb.com/api/new-york-times-archive
+* Google Books API : https://www.programmableweb.com/api/google-books
 
 
 # 2] Music Library 
