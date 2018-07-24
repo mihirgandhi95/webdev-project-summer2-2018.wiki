@@ -1,0 +1,24 @@
+Welcome to the webdev-project-summer2-2018 wiki!
+The three alternate topics the team is considering for the project are: 
+# 1] Book Store
+* Problem statement : People can access the different books they want to read and keep a track of the books that they have read. Publishers can update books that they are going to publish. People can follow what other people are reading. 
+* Target audience : Students, Professors, General Public
+* Solution proposal : We are planning to create an application that can allow people to track the books they want to read and allows publishers to create posts for the new books they are publishing. 
+* Data source(s) : New York Times API : https://www.programmableweb.com/api/new-york-times-archive
+Google Books API : https://www.programmableweb.com/api/google-books
+
+
+# 2] Music Library 
+
+* Problem statement
+* Target audience
+* Solution proposal
+* Data source(s)
+
+# 3] Travel Guider
+* Problem statement : People want to be able to find new places to visit close to them. The person using the app can choose the location where they want to travel and the application will find places of interest close to that place and give the results. The application allows people to follow other people and they can see which places other people visit. 
+* Target audience : General Public
+* Solution proposal : The application will allow other people to follow friends and see the locations where they visit. It provides information about the places to visit at a particular location.
+* Data source(s): https://developers.google.com/places/web-service/intro
+
+
