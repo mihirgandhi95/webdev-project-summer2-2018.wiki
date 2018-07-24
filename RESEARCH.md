@@ -35,7 +35,8 @@ In an attempt to solve the above mentioned problem, our application provides a o
 
 # 3] Travel Guide
 
-* Problem statement : People want to be able to find new places to visit close to them. The person using the app can choose the location where they want to travel and the application will find places of interest close to that place and give the results. The application allows people to follow other people and they can see which places other people visit. 
+**Problem Statement:**
+People want to be able to find new places to visit close to them. The person using the app can choose the location where they want to travel and the application will find places of interest close to that place and give the results. The application allows people to follow other people and they can see which places other people visit. 
 
 **Target audience:**
  General Public
