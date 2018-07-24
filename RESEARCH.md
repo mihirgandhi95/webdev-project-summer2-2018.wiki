@@ -19,6 +19,10 @@ Google Books API : https://www.programmableweb.com/api/google-books
 * Problem statement : People want to be able to find new places to visit close to them. The person using the app can choose the location where they want to travel and the application will find places of interest close to that place and give the results. The application allows people to follow other people and they can see which places other people visit. 
 * Target audience : General Public
 * Solution proposal : The application will allow other people to follow friends and see the locations where they visit. It provides information about the places to visit at a particular location.
-* Data source(s): https://developers.google.com/places/web-service/intro
+
+**Data source(s):**
+* https://developers.google.com/places/web-service/intro
+* https://www.programmableweb.com/api/tripadvisor
+
 
 
