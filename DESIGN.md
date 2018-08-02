@@ -5,11 +5,11 @@ We have decided to work on the Book Library Management Application.
 We are planning to create an application that can allow people to track the books they want to read and allows publishers to create posts for the new books they are publishing.
 
 ### System Users:
-Admin
-Anonymous
-Reader
-Author
-Publisher
+* Admin
+* Anonymous
+* Reader
+* Author
+* Publisher
 
 ## Features:
 Admin can perform CRUD operations on USER
