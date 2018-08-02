@@ -1,17 +1,17 @@
-Description:
+# Description:
 We have decided to work on the Book Library Management Application.
 
-Book Management System Description:
+## Book Management System Description:
 We are planning to create an application that can allow people to track the books they want to read and allows publishers to create posts for the new books they are publishing.
 
-System Users:
-Admin
-Anonymous
-Reader
-Author
-Publisher
+## System Users:
+### Admin
+### Anonymous
+### Reader
+### Author
+### Publisher
 
-Features:
+## Features:
 Admin can perform CRUD operations on USER
 Author can claim books that are written by them
 Publishers can create book launch events
@@ -35,18 +35,18 @@ Readers can create private notes for the books that they have read.
 
 ## Sequence Diagrams
 
-1. Sequence diagram for readers adding books to their library
+### 1. Sequence diagram for readers adding books to their library
 
 ![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/sequence/addToLibrary.png)
 
-2. Sequence diagram for author claiming his books
+### 2. Sequence diagram for author claiming his books
 
 ![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/sequence/claimAuthor.png)
 
-3. Sequence diagram for publisher creating book release events 
+### 3. Sequence diagram for publisher creating book release events 
 
 ![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/sequence/createEvent.png)
 
-4. Sequence diagram for users finding a book from the book store
+### 4. Sequence diagram for users finding a book from the book store
 
 ![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/sequence/findBook.png)
