@@ -25,28 +25,28 @@ Readers can create private notes for the books that they have read.
 
 
 
-[Class diagram 1 link](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/images/UMLClass2.png)
+[Class diagram 1 link](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/UMLClass2.png)
 
-[Class diagram 2 link](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/images/UMLClass1.jpg)
+[Class diagram 2 link](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/UMLClass1.jpg)
 
 
-![ClassDiagram](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/images/UMLClass2.png)
+![ClassDiagram](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/UMLClass2.png)
 
 
 ## Sequence Diagrams
 
 1. Sequence diagram for readers adding books to their library
 
-![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/images/sequence/addToLibrary.png)
+![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/sequence/addToLibrary.png)
 
 2. Sequence diagram for author claiming his books
 
-![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/images/sequence/claimAuthor.png)
+![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/sequence/claimAuthor.png)
 
 3. Sequence diagram for publisher creating book release events 
 
-![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/images/sequence/createEvent.png)
+![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/sequence/createEvent.png)
 
 4. Sequence diagram for users finding a book from the book store
 
-![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/images/sequence/findBook.png)
+![Sequence_AddLibrary](https://github.com/mihirgandhi95/webdev-project-summer2-2018/blob/master/Design/sequence/findBook.png)
